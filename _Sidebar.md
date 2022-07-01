@@ -4,6 +4,7 @@
 <summary>[[Added Content]]</summary>
 
 * [[Getting Started]]
+* [[Tools]]
 * [[Blocks]]
 * [[Stairs]]
 * [[Slabs]]
