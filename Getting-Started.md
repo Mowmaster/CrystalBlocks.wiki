@@ -1,4 +1,4 @@
-Depending on what mods you have installed, getting ahold of [[Crystal Stone]] can happen a number of different ways.
+Depending on what mods you have installed, getting ahold of Crystal Stone can happen a number of different ways.
 
 # By Default:
 (JEI has recipes For all of this)
@@ -20,7 +20,7 @@ Depending on what mods you have installed, getting ahold of [[Crystal Stone]] ca
 
 ![image](https://user-images.githubusercontent.com/10681506/176977544-9b1b8998-610a-4612-a099-fdec47a4e771.png)
 
-- Also placing any `forge:stone` on any face of the [[Crystal Node]] will produce [[Crystal Stone]] of the same color. 
+- Also placing any `forge:stone` on any face of the [[Crystal Node]] will produce Crystal Stone of the same color. 
 
 ![image](https://user-images.githubusercontent.com/10681506/176977596-62185991-32b1-4e59-860b-07caa8766141.png)
 
