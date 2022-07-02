@@ -6,8 +6,6 @@
 * [[Getting Started]]
 * [[Tools]]
 * [[Blocks]]
-* [[Stairs]]
-* [[Slabs]]
 
 
 </details>
