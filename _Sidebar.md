@@ -6,6 +6,7 @@
 * [[Getting Started]]
 * [[Tools]]
 * [[Blocks]]
+* [[Future Plans]]
 
 
 </details>
